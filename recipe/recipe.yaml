@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: google-cloud-bigtable
-  version: "2.51.1"
+  version: "2.52.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 88c7fd65a222aaa812409a008607906af35d5e52cefe2b15d635d0fca3dee868
+  sha256: 1a5a37dd62546b1e5a95b144f6e0a84cc78d53e01f4bea62bf31e5fd4012dfc9
 
 build:
   number: 0
